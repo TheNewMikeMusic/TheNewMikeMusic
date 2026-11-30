@@ -19,26 +19,26 @@ Fintech / E-commerce / Digital Marketplaces / Trading Systems
 <!-- LOC_START -->
 LOC by cloc. Engineering LOC excludes lockfiles & generated assets.
 
-**Repositories:** 36  |  **Engineering LOC:** 1,818,152  |  **Total LOC:** 2,864,112 (incl config/data)  |  **Sync:** 2026-11-29 04:33 UTC
+**Repositories:** 37  |  **Engineering LOC:** 1,619,574  |  **Total LOC:** 2,673,014 (incl config/data)  |  **Sync:** 2026-11-30 05:04 UTC
 
 #### Language Distribution
 | Language | LOC |
 | :--- | :--- |
-| JSON | 1,045,960 |
-| HTML | 719,361 |
-| TypeScript | 492,089 |
-| Markdown | 171,741 |
-| Swift | 148,897 |
-| JavaScript | 83,832 |
+| JSON | 1,053,440 |
+| HTML | 717,622 |
+| TypeScript | 337,960 |
+| Swift | 173,400 |
+| Markdown | 162,824 |
+| Python | 57,431 |
 
 #### Technical Depth by Repository
 | Repository | Engineering LOC | Total LOC |
 | :--- | :--- | :--- |
 | `ai-xiaowu` | 716,849 | 927,206 |
-| `Omi-ERP` | 231,266 | 231,579 |
 | `Lanna-Sound-Map-Native-iOS-V2` | 91,424 | 148,610 |
 | `hotpot-rights-capital` | 90,620 | 199,609 |
 | `PicFlow` | 79,244 | 81,230 |
+| `Ekavo-ERP` | 74,694 | 117,594 |
 
 <details>
 <summary>More details</summary>
@@ -46,38 +46,39 @@ LOC by cloc. Engineering LOC excludes lockfiles & generated assets.
 #### Full Language Breakdown
 | Language | LOC |
 | :--- | :--- |
-| JSON | 1,045,960 |
-| HTML | 719,361 |
-| TypeScript | 492,089 |
-| Markdown | 171,741 |
-| Swift | 148,897 |
-| JavaScript | 83,832 |
-| Python | 56,977 |
-| CSS | 56,896 |
-| Bourne Shell | 25,556 |
-| XML | 12,180 |
+| JSON | 1,053,440 |
+| HTML | 717,622 |
+| TypeScript | 337,960 |
+| Swift | 173,400 |
+| Markdown | 162,824 |
+| Python | 57,431 |
+| CSS | 46,564 |
+| JavaScript | 35,779 |
+| Bourne Shell | 25,439 |
+| XML | 15,665 |
 | Kotlin | 9,824 |
-| Text | 7,844 |
-| SQL | 5,825 |
+| Text | 8,242 |
 | PowerShell | 4,869 |
 | Java | 4,421 |
-| Prisma Schema | 4,398 |
+| SQL | 3,927 |
 | zsh | 3,410 |
+| Prisma Schema | 2,158 |
 | JSX | 1,899 |
 | Fish Shell | 1,714 |
-| SVG | 1,711 |
-| YAML | 1,390 |
+| SVG | 1,708 |
+| YAML | 1,402 |
 | Rust | 984 |
 | CSV | 705 |
 | Gradle | 452 |
 | Bourne Again Shell | 270 |
 | make | 269 |
 | DOS Batch | 265 |
-| Dockerfile | 123 |
-| TOML | 94 |
+| Dockerfile | 101 |
+| TOML | 93 |
 | INI | 62 |
 | diff | 32 |
 | Properties | 28 |
+| Snakemake | 21 |
 | Mako | 18 |
 | ProGuard | 16 |
 
@@ -85,7 +86,6 @@ LOC by cloc. Engineering LOC excludes lockfiles & generated assets.
 | Repository | Engineering LOC | Total LOC |
 | :--- | :--- | :--- |
 | `ai-xiaowu` | 716,849 | 927,206 |
-| `Omi-ERP` | 231,266 | 231,579 |
 | `Lanna-Sound-Map-Native-iOS-V2` | 91,424 | 148,610 |
 | `hotpot-rights-capital` | 90,620 | 199,609 |
 | `PicFlow` | 79,244 | 81,230 |
@@ -97,6 +97,7 @@ LOC by cloc. Engineering LOC excludes lockfiles & generated assets.
 | `Gastly` | 36,003 | 36,072 |
 | `copper-elf` | 35,616 | 204,975 |
 | `AssetLens` | 33,759 | 34,714 |
+| `MUBUD` | 32,687 | 40,480 |
 | `Hotpot-Records` | 30,283 | 30,892 |
 | `afmicrofiber` | 22,958 | 56,790 |
 | `Maclock` | 22,097 | 22,168 |
@@ -115,7 +116,7 @@ LOC by cloc. Engineering LOC excludes lockfiles & generated assets.
 | `donenotes-meeting` | 2,038 | 2,107 |
 | `dance_parser` | 1,243 | 1,243 |
 | `samsung-tablet-handoff` | 579 | 626 |
-| `TheNewMikeMusic` | 271 | 271 |
+| `TheNewMikeMusic` | 272 | 272 |
 | `Lanna-Sound-Map-TestFlight-Pages` | 217 | 217 |
 </details>
 <!-- LOC_END -->
