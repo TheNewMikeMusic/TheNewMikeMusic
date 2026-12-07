@@ -19,26 +19,26 @@ Fintech / E-commerce / Digital Marketplaces / Trading Systems
 <!-- LOC_START -->
 LOC by cloc. Engineering LOC excludes lockfiles & generated assets.
 
-**Repositories:** 37  |  **Engineering LOC:** 1,619,575  |  **Total LOC:** 2,673,015 (incl config/data)  |  **Sync:** 2026-12-06 04:50 UTC
+**Repositories:** 48  |  **Engineering LOC:** 1,818,040  |  **Total LOC:** 2,874,627 (incl config/data)  |  **Sync:** 2026-12-07 05:10 UTC
 
 #### Language Distribution
 | Language | LOC |
 | :--- | :--- |
-| JSON | 1,053,440 |
-| HTML | 717,622 |
-| TypeScript | 337,960 |
-| Swift | 173,400 |
-| Markdown | 162,825 |
-| Python | 57,431 |
+| JSON | 1,056,587 |
+| HTML | 720,086 |
+| TypeScript | 370,074 |
+| Swift | 260,255 |
+| Markdown | 165,264 |
+| Python | 71,921 |
 
 #### Technical Depth by Repository
 | Repository | Engineering LOC | Total LOC |
 | :--- | :--- | :--- |
 | `ai-xiaowu` | 716,849 | 927,206 |
+| `backup-delhi-sound-map-native-ios` | 96,521 | 96,736 |
 | `Lanna-Sound-Map-Native-iOS-V2` | 91,424 | 148,610 |
-| `hotpot-rights-capital` | 90,620 | 199,609 |
+| `erc-by-ekavo` | 90,620 | 199,609 |
 | `PicFlow` | 79,244 | 81,230 |
-| `Ekavo-ERP` | 74,694 | 117,594 |
 
 <details>
 <summary>More details</summary>
@@ -46,35 +46,35 @@ LOC by cloc. Engineering LOC excludes lockfiles & generated assets.
 #### Full Language Breakdown
 | Language | LOC |
 | :--- | :--- |
-| JSON | 1,053,440 |
-| HTML | 717,622 |
-| TypeScript | 337,960 |
-| Swift | 173,400 |
-| Markdown | 162,825 |
-| Python | 57,431 |
-| CSS | 46,564 |
-| JavaScript | 35,779 |
-| Bourne Shell | 25,439 |
-| XML | 15,665 |
+| JSON | 1,056,587 |
+| HTML | 720,086 |
+| TypeScript | 370,074 |
+| Swift | 260,255 |
+| Markdown | 165,264 |
+| Python | 71,921 |
+| JavaScript | 65,165 |
+| CSS | 64,729 |
+| Bourne Shell | 34,069 |
+| XML | 16,068 |
 | Kotlin | 9,824 |
-| Text | 8,242 |
+| Text | 8,573 |
 | PowerShell | 4,869 |
 | Java | 4,421 |
-| SQL | 3,927 |
-| zsh | 3,410 |
-| Prisma Schema | 2,158 |
-| JSX | 1,899 |
+| SQL | 4,294 |
+| JSX | 3,546 |
+| zsh | 3,416 |
+| Prisma Schema | 2,496 |
+| SVG | 2,124 |
 | Fish Shell | 1,714 |
-| SVG | 1,708 |
-| YAML | 1,402 |
+| YAML | 1,609 |
 | Rust | 984 |
 | CSV | 705 |
 | Gradle | 452 |
+| make | 443 |
 | Bourne Again Shell | 270 |
-| make | 269 |
 | DOS Batch | 265 |
-| Dockerfile | 101 |
-| TOML | 93 |
+| Dockerfile | 133 |
+| TOML | 94 |
 | INI | 62 |
 | diff | 32 |
 | Properties | 28 |
@@ -86,8 +86,9 @@ LOC by cloc. Engineering LOC excludes lockfiles & generated assets.
 | Repository | Engineering LOC | Total LOC |
 | :--- | :--- | :--- |
 | `ai-xiaowu` | 716,849 | 927,206 |
+| `backup-delhi-sound-map-native-ios` | 96,521 | 96,736 |
 | `Lanna-Sound-Map-Native-iOS-V2` | 91,424 | 148,610 |
-| `hotpot-rights-capital` | 90,620 | 199,609 |
+| `erc-by-ekavo` | 90,620 | 199,609 |
 | `PicFlow` | 79,244 | 81,230 |
 | `Ekavo-ERP` | 74,694 | 117,594 |
 | `Soundmap` | 69,955 | 450,848 |
@@ -96,27 +97,37 @@ LOC by cloc. Engineering LOC excludes lockfiles & generated assets.
 | `tbt-paper-terminal` | 36,405 | 36,496 |
 | `Gastly` | 36,003 | 36,072 |
 | `copper-elf` | 35,616 | 204,975 |
+| `backup-tbt-paper-terminal` | 33,782 | 33,873 |
 | `AssetLens` | 33,759 | 34,714 |
 | `MUBUD` | 32,687 | 40,480 |
-| `Hotpot-Records` | 30,283 | 30,892 |
+| `Hotpot-Records` | 27,767 | 28,382 |
+| `soundmap-festival-edition` | 27,226 | 29,857 |
 | `afmicrofiber` | 22,958 | 56,790 |
 | `Maclock` | 22,097 | 22,168 |
 | `fake-cigarette-bubble-toy` | 22,050 | 22,147 |
 | `undefinedesign-erp` | 20,430 | 20,621 |
 | `Lanna-Sound-Map` | 18,974 | 23,426 |
+| `backup-wps-project` | 17,916 | 17,975 |
 | `beast-china-content-ops-dashboard` | 16,269 | 16,368 |
 | `MQSL` | 15,211 | 24,537 |
 | `xfinds-cross-border-freight-comparison` | 14,441 | 17,682 |
 | `Ekavo-Persona-Studio` | 14,347 | 14,451 |
 | `openclaw-backup` | 11,413 | 13,004 |
+| `backup-mangapersona-studio` | 11,089 | 11,177 |
+| `backup-melodic-metadata-massacrer` | 9,743 | 9,744 |
 | `ecom-asset-studio` | 7,800 | 7,860 |
 | `Tao-Archive` | 5,908 | 5,961 |
 | `procurement-sync-assistant` | 4,318 | 4,418 |
+| `backup-meridian-ai` | 3,860 | 3,912 |
 | `DIT-ingest` | 2,101 | 2,247 |
 | `donenotes-meeting` | 2,038 | 2,107 |
 | `dance_parser` | 1,243 | 1,243 |
 | `samsung-tablet-handoff` | 579 | 626 |
+| `backup-codex-maintenance` | 418 | 419 |
+| `backup-codex-memory` | 416 | 417 |
 | `TheNewMikeMusic` | 273 | 273 |
 | `Lanna-Sound-Map-TestFlight-Pages` | 217 | 217 |
+| `backup-calendar-research` | 5 | 6 |
+| `backup-android-device-validation` | 5 | 6 |
 </details>
 <!-- LOC_END -->
