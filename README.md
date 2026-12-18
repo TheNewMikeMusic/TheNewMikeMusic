@@ -19,17 +19,17 @@ Fintech / E-commerce / Digital Marketplaces / Trading Systems
 <!-- LOC_START -->
 LOC by cloc. Engineering LOC excludes lockfiles & generated assets.
 
-**Repositories:** 49  |  **Engineering LOC:** 1,818,051  |  **Total LOC:** 2,874,638 (incl config/data)  |  **Sync:** 2026-12-17 03:54 UTC
+**Repositories:** 49  |  **Engineering LOC:** 1,896,185  |  **Total LOC:** 2,978,579 (incl config/data)  |  **Sync:** 2026-12-18 03:11 UTC
 
 #### Language Distribution
 | Language | LOC |
 | :--- | :--- |
-| JSON | 1,056,587 |
-| HTML | 720,086 |
-| TypeScript | 370,074 |
+| JSON | 1,082,394 |
+| HTML | 720,087 |
+| TypeScript | 436,374 |
 | Swift | 260,255 |
-| Markdown | 165,275 |
-| Python | 71,921 |
+| Markdown | 165,662 |
+| CSS | 75,709 |
 
 #### Technical Depth by Repository
 | Repository | Engineering LOC | Total LOC |
@@ -46,27 +46,27 @@ LOC by cloc. Engineering LOC excludes lockfiles & generated assets.
 #### Full Language Breakdown
 | Language | LOC |
 | :--- | :--- |
-| JSON | 1,056,587 |
-| HTML | 720,086 |
-| TypeScript | 370,074 |
+| JSON | 1,082,394 |
+| HTML | 720,087 |
+| TypeScript | 436,374 |
 | Swift | 260,255 |
-| Markdown | 165,275 |
-| Python | 71,921 |
+| Markdown | 165,662 |
+| CSS | 75,709 |
+| Python | 72,240 |
 | JavaScript | 65,165 |
-| CSS | 64,729 |
 | Bourne Shell | 34,069 |
 | XML | 16,068 |
 | Kotlin | 9,824 |
 | Text | 8,573 |
 | PowerShell | 4,869 |
 | Java | 4,421 |
-| SQL | 4,294 |
+| SQL | 4,330 |
 | JSX | 3,546 |
-| zsh | 3,416 |
+| zsh | 3,473 |
 | Prisma Schema | 2,496 |
-| SVG | 2,124 |
+| SVG | 2,138 |
 | Fish Shell | 1,714 |
-| YAML | 1,609 |
+| YAML | 1,649 |
 | Rust | 984 |
 | CSV | 705 |
 | Gradle | 452 |
@@ -90,6 +90,7 @@ LOC by cloc. Engineering LOC excludes lockfiles & generated assets.
 | `Lanna-Sound-Map-Native-iOS-V2` | 91,424 | 148,610 |
 | `erc-by-ekavo` | 90,620 | 199,609 |
 | `PicFlow` | 79,244 | 81,230 |
+| `ekavo` | 78,134 | 103,941 |
 | `Ekavo-ERP` | 74,694 | 117,594 |
 | `Soundmap` | 69,955 | 450,848 |
 | `bambu-qa-feishu-bot` | 50,995 | 67,392 |
