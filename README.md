@@ -19,26 +19,26 @@ Fintech / E-commerce / Digital Marketplaces / Trading Systems
 <!-- LOC_START -->
 LOC by cloc. Engineering LOC excludes lockfiles & generated assets.
 
-**Repositories:** 49  |  **Engineering LOC:** 1,896,186  |  **Total LOC:** 2,978,580 (incl config/data)  |  **Sync:** 2026-12-23 04:00 UTC
+**Repositories:** 49  |  **Engineering LOC:** 2,127,452  |  **Total LOC:** 3,210,159 (incl config/data)  |  **Sync:** 2026-12-24 04:04 UTC
 
 #### Language Distribution
 | Language | LOC |
 | :--- | :--- |
-| JSON | 1,082,394 |
-| HTML | 720,087 |
-| TypeScript | 436,374 |
+| JSON | 1,082,707 |
+| HTML | 721,949 |
+| TypeScript | 590,503 |
 | Swift | 260,255 |
-| Markdown | 165,663 |
-| CSS | 75,709 |
+| Markdown | 175,950 |
+| JavaScript | 115,368 |
 
 #### Technical Depth by Repository
 | Repository | Engineering LOC | Total LOC |
 | :--- | :--- | :--- |
 | `ai-xiaowu` | 716,849 | 927,206 |
+| `Omi-ERP` | 231,266 | 231,579 |
 | `backup-delhi-sound-map-native-ios` | 96,521 | 96,736 |
 | `Lanna-Sound-Map-Native-iOS-V2` | 91,424 | 148,610 |
 | `erc-by-ekavo` | 90,620 | 199,609 |
-| `PicFlow` | 79,244 | 81,230 |
 
 <details>
 <summary>More details</summary>
@@ -46,35 +46,35 @@ LOC by cloc. Engineering LOC excludes lockfiles & generated assets.
 #### Full Language Breakdown
 | Language | LOC |
 | :--- | :--- |
-| JSON | 1,082,394 |
-| HTML | 720,087 |
-| TypeScript | 436,374 |
+| JSON | 1,082,707 |
+| HTML | 721,949 |
+| TypeScript | 590,503 |
 | Swift | 260,255 |
-| Markdown | 165,663 |
-| CSS | 75,709 |
-| Python | 72,240 |
-| JavaScript | 65,165 |
-| Bourne Shell | 34,069 |
+| Markdown | 175,950 |
+| JavaScript | 115,368 |
+| CSS | 86,041 |
+| Python | 72,341 |
+| Bourne Shell | 34,186 |
 | XML | 16,068 |
 | Kotlin | 9,824 |
 | Text | 8,573 |
+| SQL | 6,228 |
 | PowerShell | 4,869 |
+| Prisma Schema | 4,736 |
 | Java | 4,421 |
-| SQL | 4,330 |
 | JSX | 3,546 |
 | zsh | 3,473 |
-| Prisma Schema | 2,496 |
-| SVG | 2,138 |
+| SVG | 2,153 |
 | Fish Shell | 1,714 |
-| YAML | 1,649 |
+| YAML | 1,708 |
 | Rust | 984 |
 | CSV | 705 |
 | Gradle | 452 |
 | make | 443 |
 | Bourne Again Shell | 270 |
 | DOS Batch | 265 |
-| Dockerfile | 133 |
-| TOML | 94 |
+| Dockerfile | 155 |
+| TOML | 95 |
 | INI | 62 |
 | diff | 32 |
 | Properties | 28 |
@@ -86,6 +86,7 @@ LOC by cloc. Engineering LOC excludes lockfiles & generated assets.
 | Repository | Engineering LOC | Total LOC |
 | :--- | :--- | :--- |
 | `ai-xiaowu` | 716,849 | 927,206 |
+| `Omi-ERP` | 231,266 | 231,579 |
 | `backup-delhi-sound-map-native-ios` | 96,521 | 96,736 |
 | `Lanna-Sound-Map-Native-iOS-V2` | 91,424 | 148,610 |
 | `erc-by-ekavo` | 90,620 | 199,609 |
